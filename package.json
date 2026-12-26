@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-auto-print",
+  "version": "1.0.0",
+  "description": "Print files received on WhatsApp automatically",
+  "main": "whatsapp-print.js",
+  "scripts": { "start": "node whatsapp-print.js" },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdf-to-printer": "^5.8.1",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.6"
+  }
+}
